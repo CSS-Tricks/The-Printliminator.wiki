@@ -1,3 +1,8 @@
+#### Version 3.1.2 (9/15/2015)
+
+* Add missing <kbd>Shift</kbd>+Click functionality.
+* Make drag area larger while dragging. Fixes [issue #4](https://github.com/CSS-Tricks/The-Printliminator/issues/4).
+
 #### Version 3.1.1 (9/14/2015)
 
 * Readme: Fix screenshot
