@@ -1,3 +1,8 @@
+#### Version 4.0.3 (9/28/2015)
+
+* Fix icon file name in Chrome manifest which was preventing the extension from working.
+* Added, then removed Chrome extension autoupdating code... no longer supported :(
+
 #### Version 4.0.1 (9/28/2015)
 
 * Update your Bookmarklets as the code to execute the loaded Printliminator code has changed!
