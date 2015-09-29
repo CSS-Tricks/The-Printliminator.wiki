@@ -1,3 +1,17 @@
+#### Version 4.0.1 (9/28/2015)
+
+* Update your Bookmarklets as the code to execute the loaded Printliminator code has changed!
+* Big lumped changes...
+  * Created Chrome & Opera extensions (no change needed to support both).
+  * Grunt build to include all code for the bookmarklet & extension code in one file.
+  * Added English locale file which make it easy to add additional language support.
+  * A main `src/options.json` file now contains settings & class names used across all files.
+  * Converted all css to SCSS.
+  * New The Printliminator logo designed by Chris!
+  * Add some basic unit testing for DOM traversing.
+  * All production files are now located in the `dist` folder; `printliminator.min.js` is still located in the root.
+  * Added [wiki documentation](https://github.com/CSS-Tricks/The-Printliminator/wiki).
+
 #### Version 3.1.2 (9/15/2015)
 
 * Add missing <kbd>Shift</kbd>+Click functionality.
