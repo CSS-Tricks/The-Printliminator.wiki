@@ -2,6 +2,7 @@
 
 * As of this writing, only English is available.
 * If you are willing and able, please provide the translations for a language.
+* Learn more about [Chrome i18n locales here](https://developer.chrome.com/extensions/i18n#overview-locales)
 
 ### Details
 

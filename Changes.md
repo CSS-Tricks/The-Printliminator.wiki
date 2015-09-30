@@ -1,7 +1,17 @@
+#### Version 4.0.4 (9/30/2015)
+
+* Add screenshots of Opera extesion.
+* Rename Chrome screenshots.
+* Version bump to resubmit Opera extension.
+
 #### Version 4.0.3 (9/28/2015)
 
 * Fix icon file name in Chrome manifest which was preventing the extension from working.
 * Added, then removed Chrome extension autoupdating code... no longer supported :(
+
+#### Version 4.0.2
+
+* Skipped.
 
 #### Version 4.0.1 (9/28/2015)
 
