@@ -3,7 +3,7 @@
 * As of this writing, only English is available.
 * If you are willing and able, please provide the translations for a language.
 * Learn more about [Chrome i18n locales here](https://developer.chrome.com/extensions/i18n#overview-locales).
-* You can also contribute by going through [Transifex](https://www.transifex.com/css-tricks/the-printliminator/dashboard/). Sorry, no payments are made, we're all just supporting open-source projects.
+* You can also contribute by going through [Transifex](https://www.transifex.com/css-tricks/the-printliminator/). You will need to register, and sorry, no payments are made, we're all just supporting open-source projects.
 
 ### Details
 
