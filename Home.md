@@ -21,6 +21,10 @@ The following forms are planned:
 * Please search for solutions within the [issues section](https://github.com/CSS-Tricks/The-Printliminator/issues).
 * If you can't find a solution, please open a [new issue](https://github.com/CSS-Tricks/The-Printliminator/issues/new).
 
+### Want to Contribute?
+
+* See the [[Contributing]] wiki page for more details.
+
 ### Language support
 
 * Currently the extension is only available in English.
