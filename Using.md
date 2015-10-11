@@ -133,9 +133,9 @@ Note: Firefox does not have a built-in print preview, so you may need to use an 
 
 The font size of the main page can be changed by using the following keys:
 
-* <kbd>Numpad +</kbd> will increase the `<body>` font size by one.
-* <kbd>Numpad -</kbd> will decrease the `<body>` font size by one.
-* <kbd>Numpad *</kbd> will restore the original `<body>` font size.
+* <kbd>Numpad +</kbd> or <kbd>+</kbd> (okay to press <kbd>=</kbd> without <kbd>Shift</kbd>) will increase the `<body>` font size by one.
+* <kbd>Numpad -</kbd> or <kbd>-</kbd> will decrease the `<body>` font size by one.
+* <kbd>Numpad *</kbd> or <kbd>*</kbd> (okay to press <kbd>8</kbd> without <kbd>Shift</kbd>) will restore the original `<body>` font size.
 
 Note that even though the body font size is changing, this may not apply to elements that have a specific font size setting (e.g. `<h1>` elements).
 
