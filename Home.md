@@ -5,11 +5,12 @@
 The Printliminator is currently available in the following forms:
 
 * [[Bookmarklet]].
-* [Chrome](https://chrome.google.com/webstore/detail/the-printliminator/nklechikgnfoonbfmcalddjcpmcmgapf?hl=en-US&gl=US) & Opera (same as Chrome) extension.
+* [Chrome](https://chrome.google.com/webstore/detail/the-printliminator/nklechikgnfoonbfmcalddjcpmcmgapf?hl=en-US&gl=US) extension.
+* [Opera](//addons.opera.com/en/extensions/details/the-printliminator/?display=en) extension.
 
 The following forms are planned:
 
-* Safari extension.
+* Safari extension (see [issue #6](https://github.com/CSS-Tricks/The-Printliminator/issues/6)).
 * Firefox addon.
 
 ### Using Printliminator
@@ -27,5 +28,7 @@ The following forms are planned:
 
 ### Language support
 
-* Currently the extension is only available in English.
+* Currently the extension is available in:
+ * English
+ * French
 * If you would like to contribute by providing translations, please refer to the [[Language]] wiki page for more details.
