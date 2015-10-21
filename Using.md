@@ -1,5 +1,5 @@
 Sections:
-<a href="#opening-and-closing-the-popup">Opening and Closing the Popup</a>
+<a href="#opening-and-closing-the-popup">Opening and Closing the Popup</a> |
 <a href="#removing-items">Removing Items</a> |
 <a href="#removing-everything-except-an-element">Remove Everything Except An Element</a> |
 <a href="#moving-the-highlight-around">Moving the Highlight Around</a> |
