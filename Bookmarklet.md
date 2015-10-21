@@ -1,7 +1,7 @@
 Sections:
-<a href="#what-the-heck-is-a-bookmarklet">What the heck is a bookmarklet?</a>
+<a href="#what-the-heck-is-a-bookmarklet">What the heck is a bookmarklet?</a> |
 <a href="#installing">Installing</a> |
-<a href="#Using The Bookmarklet">Using The Bookmarklet</a> |
+<a href="#using-the-bookmarklet">Using The Bookmarklet</a> |
 <a href="#bookmarklet-icon">Bookmarklet Icon?</a> |
 <a href="#limitations">Limitations</a>
 
